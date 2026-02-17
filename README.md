@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hi, I'm Chandraprakash!
 
-<!--
-**chandraprakash18/chandraprakash18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student  
+💻 Passionate about programming, problem solving & technology  
+🚀 Currently learning: Data Structures, Web Development & Software Development  
+🌱 Improving my skills every day and building real-world projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills & Technologies
+- 💻 Languages: C++, Java, Python, JavaScript
+- 🌐 Web: HTML, CSS, Node.js
+- 🛢️ Database: MySQL
+- ⚙️ Tools: Git, GitHub, VS Code
+
+---
+
+## 📚 Currently Working On
+- Building projects to strengthen development skills
+- Practcing Data Structures & Algorithms
+- Learning backend development
+
+---
+
+## 🎯 Goals
+- Become a skilled software developer
+- Contribute to open-source projects
+- Crack top tech company placements
+
+---
+
+## 📫 Connect With Me
+- ✉️ Email: chandraprakashgurjar2006@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/chandraprakash-gurjar-366390367?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
